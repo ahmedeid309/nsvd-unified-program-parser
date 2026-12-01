@@ -1,0 +1,6 @@
+data/
+run_dir_experiment/
+scenes/
+experiment_dir/
+results_dir/
+preprocessings.ipynb
